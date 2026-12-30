@@ -121,7 +121,7 @@ function Intro(): ReactElement {
 
               <ButtonsHolder>
                 <BigLink
-                  href="https://www.toptal.com/resume/prateek-karki"
+                  href="https://www.toptal.com/developers/resume/prateek-karki#qZJam7"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
